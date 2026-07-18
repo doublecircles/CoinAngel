@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "window": {
+    "navigationStyle": "custom",
+    "navigationBarTitleText": "硬币天使",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fdeff2"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

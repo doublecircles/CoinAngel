@@ -1,0 +1,44 @@
+<view class="page">
+  <view class="header">
+    <text class="title">硬币天使</text>
+    <text class="subtitle">纠结的时候，问问天使吧</text>
+  </view>
+
+  <view class="question-box">
+    <textarea
+      class="question-input"
+      placeholder="写下让你纠结的事（也可以不写）"
+      placeholder-class="question-placeholder"
+      value="{{question}}"
+      bindinput="onQuestionInput"
+      maxlength="60"
+      auto-height
+      disabled="{{phase === 'flipping'}}"
+    />
+  </view>
+
+  <view class="coin-area" bindtap="onAsk">
+    <view class="coin {{phase === 'flipping' ? 'coin--flipping' : ''}}">
+      <view class="coin-face coin-face--front">
+        <text class="coin-text">{{phase === 'done' ? (decision === 'do' ? '做' : '不做') : '😇'}}</text>
+      </view>
+      <view class="coin-face coin-face--back">
+        <text class="coin-text">✨</text>
+      </view>
+    </view>
+    <view class="coin-shadow"></view>
+  </view>
+
+  <view class="result-card" wx:if="{{phase === 'done'}}">
+    <text class="result-title {{decision === 'do' ? 'result-title--do' : 'result-title--dont'}}">
+      {{decision === 'do' ? '去做吧！' : '先不做'}}
+    </text>
+    <text class="result-message">{{message}}</text>
+  </view>
+
+  <button class="ask-btn" hover-class="ask-btn--hover" bindtap="onAsk" disabled="{{phase === 'flipping'}}">
+    {{phase === 'flipping' ? '天使思考中…' : phase === 'done' ? '再问一次' : '问问天使'}}
+  </button>
+
+  <view class="footer">天使的话仅供参考，重要的决定请听从内心</view>
+</view>

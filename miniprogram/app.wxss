@@ -1,0 +1,6 @@
+page {
+  background: linear-gradient(180deg, #fdeff2 0%, #e8f1ff 60%, #eaf6ef 100%);
+  font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #6b5e76;
+  min-height: 100vh;
+}

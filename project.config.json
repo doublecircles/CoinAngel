@@ -2,7 +2,7 @@
   "compileType": "miniprogram",
   "miniprogramRoot": "miniprogram/",
   "cloudfunctionRoot": "cloudfunctions/",
-  "appid": "touristappid",
+  "appid": "wx2fcdc16106fd0b54",
   "projectname": "CoinAngel",
   "libVersion": "latest",
   "setting": {

@@ -4,7 +4,6 @@
   "cloudfunctionRoot": "cloudfunctions/",
   "appid": "wx2fcdc16106fd0b54",
   "projectname": "CoinAngel",
-  "libVersion": "latest",
   "setting": {
     "es6": true,
     "postcss": true,
